@@ -15,7 +15,7 @@ import yaml
 
 ROOT = Path(__file__).parent
 SITE = {
-    "url": "https://bbhouse1027.github.io/drbosung.github.io",  # 사용자명을 drbosung으로 바꾸면 https://drbosung.github.io
+    "url": "https://drbosung.github.io",
     "name": "옆볼 채우는 의사 김보성 원장 칼럼",
     "tagline": "강남아이디의원 김보성 원장이 직접 쓰는 옆볼·얼굴 볼륨 이야기",
     "author": "김보성",

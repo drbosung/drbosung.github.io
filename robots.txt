@@ -26,4 +26,4 @@ Allow: /
 User-agent: Yeti
 Allow: /
 
-Sitemap: https://bbhouse1027.github.io/drbosung.github.io/sitemap.xml
+Sitemap: https://drbosung.github.io/sitemap.xml
